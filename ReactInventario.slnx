@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ReactInventario/reactinventario.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
